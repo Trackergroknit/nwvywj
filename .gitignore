@@ -1,0 +1,33 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+node_modules
+dist
+coverage
+*.log
+.DS_Store
+test-results
+playwright-report
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# Demo symbol logos are third-party trademarks: downloaded by scripts/fetch-logos.mjs, never committed.
+apps/*/public/logos/
+.release
+
+.vercel
+.env*
+.cache
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# Output of scripts/screenshots-chart-types.mjs (local checks, not docs).
+screenshots/
+
+# Secrets never belong in git (keys, service accounts, registry tokens).
+*.pem
+*.key
+credentials*.json
+service-account*.json
+*.env

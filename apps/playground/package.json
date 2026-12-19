@@ -1,0 +1,25 @@
+{
+  "name": "playground",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node ../../scripts/fetch-logos.mjs",
+    "dev": "vite",
+    "prebuild": "node ../../scripts/fetch-logos.mjs",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@funnest/charts": "workspace:*",
+    "@funnest/charts-react": "workspace:*",
+    "@funnest/charts-ui": "workspace:*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "preact": "^11.2.0",
+    "vite": "^8.3.7"
+  }
+}

@@ -1,0 +1,25 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  font-family: Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  background: Canvas;
+  color: CanvasText;
+  color-scheme: light dark;
+}
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.problem {
+  margin: 10px 16px;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, CanvasText 20%, transparent);
+  border-radius: 8px;
+  font-size: 13px;
+}

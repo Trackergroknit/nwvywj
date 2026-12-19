@@ -1,0 +1,47 @@
+{
+  "name": "@funnest/charts-mcp",
+  "version": "0.11.109",
+  "description": "MCP server for Funnest Charts: chart list, JSON schemas, spec validation, PNG/SVG rendering with React code, chart suggestions, Datafeed templates",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "chart",
+    "ai",
+    "claude",
+    "cursor",
+    "funnest"
+  ],
+  "license": "Apache-2.0",
+  "author": "Funnest",
+  "homepage": "https://charts.funnest.xyz/docs/ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funnest-xyz/funnest-charts.git",
+    "directory": "packages/mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/funnest-xyz/funnest-charts/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "bin": {
+    "funnest-charts-mcp": "./dist/server.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@funnest/charts-cli": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
